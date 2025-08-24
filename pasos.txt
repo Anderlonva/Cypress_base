@@ -1,0 +1,12 @@
+teniendo instalado NodeJS y NPM 
+creamos la carpeta cypress-test-store
+la abrimos en visual studio code 
+en la terminal ejecutamos npm init
+instalamos cypress con npm install cypress --save-dev
+para abrir la interfaz de cypres ejecutamos   ---->      npx cypress open     <-- para abrir cypres
+
+
+
+tambien esta para ejecutar desde la linea de comandos
+
+npm run pruebas-chrome      este es un script que se hace en el package.json con el nombre de pruebas-chrome
